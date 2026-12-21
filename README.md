@@ -15,8 +15,11 @@ aprendendo construindo: cada disciplina do semestre vira código aqui no GitHub.
 ## 🚀 Projetos em destaque
 
 - **[Sistema de Registro de Ocorrências](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias)**
-  — sistema em C para registrar, listar, consultar e controlar o status de
-  ocorrências. Projeto final da INF029, em evolução.
+  — sistema em C, projeto final da INF029, reconstruído do início etapa
+  por etapa, já com registrar, listar e consultar funcionando.
+- **[Sistema de Registro de Ocorrências em Python](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias-Python)**
+  — evolução do mesmo sistema para o projeto final da INF032, com
+  persistência em JSON e tratamento de exceções, em construção.
 - **[INF032 — Python](https://github.com/InaldoSantos/INF032---Topicos-Avancados-II---Introducao-a-Python)**
   — listas de exercícios e estudos de Python da disciplina.
 - **[MyLinks-IS](https://github.com/InaldoSantos/MyLinks-IS)**
