@@ -16,10 +16,14 @@ aprendendo construindo: cada disciplina do semestre vira código aqui no GitHub.
 
 - **[Sistema de Registro de Ocorrências](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias)**
   — sistema em C, projeto final da INF029, reconstruído do início etapa
-  por etapa, já com registrar, listar e consultar funcionando.
+  por etapa, já com registrar, listar, consultar, alterar e exclusão
+  lógica com status funcionando.
 - **[Sistema de Registro de Ocorrências em Python](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias-Python)**
-  — evolução do mesmo sistema para o projeto final da INF032, com
-  persistência em JSON e tratamento de exceções, em construção.
+  — evolução do mesmo sistema para o projeto final da INF032, já com
+  registrar, listar e consultar funcionando, em construção.
+- **[Catálogo de Livros](https://github.com/InaldoSantos/INF006-Catalogo-de-Livros)**
+  — ordenação em C com Insertion Sort e interface gráfica em Tkinter
+  chamando o backend por ctypes, da INF006.
 - **[INF032 — Python](https://github.com/InaldoSantos/INF032---Topicos-Avancados-II---Introducao-a-Python)**
   — listas de exercícios e estudos de Python da disciplina.
 - **[MyLinks-IS](https://github.com/InaldoSantos/MyLinks-IS)**
@@ -38,5 +42,5 @@ aprendendo construindo: cada disciplina do semestre vira código aqui no GitHub.
 
 ## 🎯 Agora
 
-Fechando o semestre 2026.2: projeto final em C, revisão de árvores e heap
-para a Prova 3 da INF006 e listas de Python em dia.
+Fechando o semestre 2026.2: projetos finais em C e Python, Prova 3 de
+árvores e heap da INF006 e o Catálogo de Livros.
