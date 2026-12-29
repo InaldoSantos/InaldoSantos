@@ -14,7 +14,7 @@ aprendendo construindo: cada disciplina do semestre vira código aqui no GitHub.
 
 ## 🚀 Projetos em destaque
 
-- **[Sistema de Registro de Ocorrências](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias)**
+- **[Sistema de Registro de Ocorrências](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias/tree/reconstrucao)**
   — sistema em C, projeto final da INF029, reconstruído do início etapa
   por etapa, já com registrar, listar, consultar, alterar e exclusão
   lógica com status funcionando.
