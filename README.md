@@ -19,8 +19,9 @@ aprendendo construindo: cada disciplina do semestre vira código aqui no GitHub.
   por etapa, com perfis de usuário comum e inspetor, exclusão lógica com
   status e persistência em arquivo.
 - **[Sistema de Registro de Ocorrências em Python](https://github.com/InaldoSantos/Sistema-Registro-Ocorrencias-Python)**
-  — evolução do mesmo sistema para o projeto final da INF032, já com
-  registrar, listar e consultar funcionando, em construção.
+  — evolução do mesmo sistema para o projeto final da INF032, construído
+  etapa por etapa, com alterar, cancelar e filtrar, persistência em JSON
+  e relatório com exportação para CSV.
 - **[Catálogo de Livros](https://github.com/InaldoSantos/INF006-Catalogo-de-Livros)**
   — ordenação em C com Insertion Sort e interface gráfica em Tkinter
   chamando o backend por ctypes, da INF006.
